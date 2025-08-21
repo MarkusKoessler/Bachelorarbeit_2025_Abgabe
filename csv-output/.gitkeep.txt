@@ -1,0 +1,1 @@
+Diese Datei dient nur dazu, dass Git auch den leeren Ordner ins Repository übernimmt.
